@@ -12,7 +12,7 @@
 
 #include "ansi.hpp"
 
-constexpr int DELAY {100}; 
+constexpr int DELAY {50}; 
 constexpr int ROWS  {48};
 constexpr int COLS  {180};
 
