@@ -1,9 +1,11 @@
-# Matrix style animation for terminal
+# Matrix style terminal animation
 
-## Simple **Matrix style animation** in C++
-
-### Images
+## Images
 ![](images/scr1.png)
 ![](images/scr2.png)
 ![](images/scr3.png)
 
+## Build & Run
+```bash
+g++ -std=c++23 src/matrix_animation.cpp -o ma && ./ma
+```
